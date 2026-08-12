@@ -188,7 +188,21 @@ transform:translateY(0);
 }
 
 
+.menu{
 
+display:block;
+padding:14px;
+border-radius:14px;
+color:#a1a1aa;
+
+}
+
+.menu:hover{
+
+background:#27272a;
+color:white;
+
+}
 
 
 
